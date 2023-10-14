@@ -17,6 +17,9 @@ Ce wiki a été fait pour :
 
 ![image](https://github.com/agslimani/wiki/assets/7368769/0883575f-d61d-459f-a7a0-3dac2dca5d71)
 
+![image](https://github.com/agslimani/wiki/assets/7368769/c452fa22-9866-434b-8923-5ab96ac2de00)
+
+
 ***
 
 La formation a été réalisée dans le projet : C:\dev\java\learning
