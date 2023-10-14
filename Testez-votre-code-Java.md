@@ -2,14 +2,19 @@
 
 14/10/2023 : https://openclassrooms.com/fr/courses/6100311-testez-votre-code-java-pour-realiser-des-applications-de-qualite/
 
-
 ***
 
 ![image](https://github.com/agslimani/wiki/assets/7368769/1ffacffb-9a7d-47ad-b628-97f6c336abe5)
 
 ![image](https://github.com/agslimani/wiki/assets/7368769/0883575f-d61d-459f-a7a0-3dac2dca5d71)
+
 ***
+
 La formation a été réalisée dans le projet : C:\dev\java\learning
+
+
+![image](https://github.com/agslimani/wiki/assets/7368769/b82caef9-6a52-4e33-91e8-1fe019ffe0a8)
+
 
 
 
