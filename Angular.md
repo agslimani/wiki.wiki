@@ -1,10 +1,10 @@
-### Sources
+### Sources :
 
 https://angular.fr/
 
 ***
 
-### Lexique
+### Lexique :
 
 **ESLint** est un outil de linting permettant d'identifier les erreurs courantes dans notre code JavaScript
 
@@ -26,7 +26,7 @@ https://angular.fr/
 
 ***
 
-### Installation
+### Installation :
 
 > prérequis avoir installé Node.js
 
@@ -34,7 +34,7 @@ https://angular.fr/
 
 ***
 
-### Commandes
+### Commandes :
 
 `ng version` permet de vérifier la version d'angular installé : 
 
