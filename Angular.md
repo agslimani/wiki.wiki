@@ -2,6 +2,8 @@
 
 `npm install -g @angular/cli`
 
-Pour vérifier la version d'angular installé : `ng version`
+`ng version` permet de vérifier la version d'angular installé : 
 
-Pour créer un nouveau projet : dans le dossier du projet faire `ng new nom-projet`
+`ng new nom-projet` permet de créer un nouveau projet dans le dossier du projet
+
+`ng server` permet de lancer un serveur local 
