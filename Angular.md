@@ -1,5 +1,7 @@
 ### Installation
 
+> prérequis avoir installé Node.js
+
 `npm install -g @angular/cli`
 
 ### Commandes
