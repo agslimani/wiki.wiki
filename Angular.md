@@ -46,4 +46,6 @@ https://angular.fr/
 
 ![image](https://github.com/agslimani/wiki/assets/7368769/5c02a4b4-08d1-4745-a690-c5063c43cbed)
 
+`ng update` permet de mettre à jour les dépendances Angular
+
 ***
