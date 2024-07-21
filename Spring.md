@@ -5,7 +5,8 @@ https://mkyong.com/tutorials/spring-boot-tutorials/
 
 ### Learn 
 
-https://spring.io/quickstart
+* https://spring.io/quickstart
+* C:\dev\projets\formation-spring\demo
 
 * @RestController
 * @GetMapping("/hello")
