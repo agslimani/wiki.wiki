@@ -1,4 +1,5 @@
 ### Git
+* installé le 15/07/2024
 * 2.45.2.windows.1
 * %HOME% = C:\dev\logiciels\PortableGit
 
