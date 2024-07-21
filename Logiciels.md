@@ -1,5 +1,6 @@
 ### Git
 2.45.2.windows.1
+* %HOME% = C:\dev\logiciels\PortableGit
 
 ***
 
