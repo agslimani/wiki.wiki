@@ -17,6 +17,8 @@ https://mkyong.com/tutorials/spring-boot-tutorials/
 
 [Building a RESTful Web Service](https://spring.io/guides/gs/rest-service)
 
+> C:\dev\projets\formation-spring\rest-service
+
 
 
 
