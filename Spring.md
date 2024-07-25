@@ -16,3 +16,6 @@ https://mkyong.com/tutorials/spring-boot-tutorials/
 
 
 **Building a RESTful Web Service**
+
+![image](https://github.com/user-attachments/assets/e0829299-345a-4c03-a5aa-860234778f96)
+
