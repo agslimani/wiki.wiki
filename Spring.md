@@ -26,5 +26,11 @@ It will respond with a JSON representation of a greeting, as the following listi
 {"id":1,"content":"Hello, World!"}
 
 
+***
+
+[Consuming a RESTful Web Service](https://spring.io/guides/gs/consuming-rest)
+
+
+
 
 
