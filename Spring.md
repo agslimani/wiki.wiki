@@ -17,6 +17,8 @@ https://mkyong.com/tutorials/spring-boot-tutorials/
 
 [Building a RESTful Web Service](https://spring.io/guides/gs/rest-service)
 
+C:\dev\projets\formation-spring\consuming-rest
+
 > C:\dev\projets\formation-spring\rest-service
 
 You will build a service that will accept HTTP GET requests at http://localhost:8080/greeting.
