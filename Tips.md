@@ -1,4 +1,4 @@
-Excel : Add sequence number
+### Excel : Add sequence number
 
 - In the cell add fonction Sequence(limitNumber)
 
