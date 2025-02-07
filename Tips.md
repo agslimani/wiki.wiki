@@ -22,5 +22,18 @@
 ### Excel : Add Checkbox
 
 ![image](https://github.com/user-attachments/assets/af92b0c5-b1c3-4fb1-bcab-00fad44275cb)
+***
+
+
+### Excel : Add Checkbox
+
+Copy text
+![image](https://github.com/user-attachments/assets/df6349cb-0f80-4d9b-b4c1-c2fbd356e1a0)
+
+Copy number
+
+![image](https://github.com/user-attachments/assets/4c075498-252d-4a9e-95eb-68108e3251fa)
+
+
 
 
