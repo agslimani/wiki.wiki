@@ -27,6 +27,10 @@
 
 ### Excel : Separate Text & Numbers
 
+1. Select the colomn
+
+2. F5
+
 `Copy text`
 
 ![image](https://github.com/user-attachments/assets/df6349cb-0f80-4d9b-b4c1-c2fbd356e1a0)
