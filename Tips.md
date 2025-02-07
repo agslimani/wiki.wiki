@@ -25,7 +25,7 @@
 ***
 
 
-### Excel : Add Checkbox
+### Excel : Separate Text & Numbers
 
 `Copy text`
 
