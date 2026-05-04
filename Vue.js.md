@@ -6,4 +6,4 @@
 
 ### Vue Directives
 
-![image](https://sgithub.fr.world.socgen/user-attachments/assets/f1b240cf-281c-41d9-b894-28c568732866)
+<img width="297" height="32" alt="image" src="https://github.com/user-attachments/assets/690a8a03-cb15-41f6-8d44-bc4c1842d517" />
