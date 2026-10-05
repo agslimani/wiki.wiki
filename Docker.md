@@ -1,5 +1,3 @@
-# Docker - Cheat Sheet Jour 1
-
 ## Concepts fondamentaux
 
 ### Image
